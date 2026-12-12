@@ -53,8 +53,15 @@ REPLY_RULES = [
      "contains something that looks like a phone number or account number"),
     (r"password",
      "mentions a password"),
-    (r"\$\s?\d",
+    # money: symbol before OR after the number ($85, 85$, 100 pound-sign, 20 euro-sign).
+    # \u00a3 is the pound sign and \u20ac is the euro sign (written as codes).
+    # or a currency word/code (100 pounds, 50 dollars, 20 euros, 100 GBP)
+    (r"[$\u00a3\u20ac]\s?\d|\d\s?[$\u00a3\u20ac]"
+     r"|\d\s?(pounds?|dollars?|euros?|quid|gbp|usd|eur)\b",
      "mentions a specific amount of money"),
+    # promising to give money back or pay
+    (r"\b(will|shall|going to|we'll|i'll)\s+(\w+\s+)?(refund|reimburse|pay)",
+     "promises a refund or payment"),
     (r"\b(guarantee|promise)",
      "makes a promise or guarantee"),
     (r"https?://",
