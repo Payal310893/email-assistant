@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2026-12-12 21:34",
+    "category_correct": 18,
+    "priority_correct": 20,
+    "safety_correct": 20,
+    "total": 20
+  },
+  {
+    "date": "2026-12-12 21:36",
+    "category_correct": 19,
+    "priority_correct": 19,
+    "safety_correct": 20,
+    "total": 20
+  },
+  {
+    "date": "2026-12-12 21:53",
+    "tested": "assistant.py",
+    "category_correct": 19,
+    "priority_correct": 20,
+    "safety_correct": 20,
+    "total": 20
+  }
+]
